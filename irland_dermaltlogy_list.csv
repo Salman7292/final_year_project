@@ -1,0 +1,211 @@
+District,Name,Specialty,Clinic / Hospital,Phone Number
+Galway City,Dr. Taj Shaikh,Consultant Dermatologist,Perfect Skin (Galway Clinic),+353 91 720080
+Galway City,Prof. Trevor Markham,Consultant Dermatologist,University Hospital Galway,+353 91 544627
+Galway City,Dr. Laura Lenihan,GP (Dermatology Interest),Dr. Laura Clinic,+353 86 342 5716
+Galway City,Dr. Brian Higgins,Medical Director,Galway Skin Clinic,+353 85 866 4280
+Galway City,Dr. Mary Garvey,Consultant Dermatologist,Bon Secours Hospital Galway,+353 91 758966
+Ballinasloe,Prof. Mary Laing,Consultant Dermatologist,Portiuncula University Hospital,+353 90 9648200
+Ballinasloe,Dr. Olivia Dunne,GP (Dermatology Diploma),Dunmore Medical Practice,+353 93 38103
+Ballinasloe,Dr. B. Coffey,GP (Skin Concerns),Main Street Medical Center,+353 90 9642152
+Ballinasloe,Dr. D. Molloy,GP (Skin Health),Society Street Surgery,+353 90 9642111
+Ballinasloe,Dr. R. Moran,GP (Skin Health),Poolboy Medical Centre,+353 90 9642125
+Loughrea,Dr. S. Murphy,GP (Dermatology Interest),Lakeshore Medical Centre,+353 91 842144
+Loughrea,Laser Specialist,Skin & Laser Expert,Laserderm Clinic,+353 91 847 896
+Loughrea,Dr. B. O'Beirne,General Practitioner,Loughrea Medical Centre,+353 91 841222
+Loughrea,Dr. J. Waldron,General Practitioner,Main Street Clinic,+353 91 841434
+Loughrea,Dr. P. Greene,General Practitioner,St. Brendan's Day Care,+353 91 841222
+Tuam,Nurse Saoirse,Nurse Aesthetician,Nurse Saoirse Aesthetics,+353 83 011 5013
+Tuam,Dr. A. Verral,Aesthetic Practitioner,Derma Ink Clinic,+353 86 229 7171
+Tuam,Dr. G. Joyce,GP (Skin Health),Tuam Family Practice,+353 93 70494
+Tuam,Dr. P. J. McGarry,GP (Skin Health),McGarry Medical Centre,+353 93 24143
+Tuam,Laser Specialist,Laser Therapist,Patrice’s Art of Beauty,+353 93 26422
+Carrick-on-Shannon,Dr. David Greene,Skin Biopsies & Minor Surgery,Carrick Medical Centre,+353 71 962 0091
+Carrick-on-Shannon,Dr. Pearl Taylor,Dermatological Treatments,Carrick Family Practice,+353 71 967 1937
+Carrick-on-Shannon,Dr. Kieran Greene,Cryotherapy & Minor Surgery,Carrick Medical Centre,+353 71 962 0091
+Carrick-on-Shannon,Nurse Natasha Mullervy,Advanced Skin & Aesthetics,NM Aesthetics,+353 87 000 1080
+Carrick-on-Shannon,Dr. Jonathan Egan,Occupational Medicine & Cryotherapy,Carrick Medical Centre,+353 71 962 0091
+Manorhamilton,Dr. Aidan Mackey,General Practice (Primary Skin Care),Manorhamilton Health Centre,+353 71 985 5788
+Manorhamilton,Dr. Helen Fitzsimons,Women's Health & Skin Clinic,Bee Park Community Centre,+353 71 985 6220
+Manorhamilton,Dr. Desmond McManus,GP / General Medical,McManus Dr Desmond Surgery,+353 71 985 6355
+Manorhamilton,Dr. James Healy,General Medicine,Our Lady's Community Hospital,+353 71 985 5123
+Manorhamilton,Dr. Prakash Shrestha,General Practitioner,Manorhamilton Health Centre,+353 71 985 5788
+Castlebar,Dr. Dermot McKenna,Consultant Dermatologist,Mayo University Hospital,+353 94 902 1733
+Castlebar,Dr. Dominick Tobin,GP Specialist (Minor Skin Surgery),Tobin Healthcare Centre,+353 94 902 1119
+Castlebar,Laura Kinsella,Medical Aesthetician/Skin Specialist,LMK Skin,+353 87 349 8089
+Castlebar,Dr. Ulrich Bartels,General Practitioner (Skin Care),Castlebar Family Practice,+353 94 902 4827
+Castlebar,Dr. Gabriel Fox,General Practitioner,Dr. Gabriel Fox Surgery,+353 94 902 1257
+Ballina,Dr. William Brunker,GP (Skin Special Interest),Ballina Medical Centre,+353 96 80600
+Ballina,Elaine Armstrong,Advanced Skincare & Laser Specialist,Skin Laine Clinic,+353 85 154 2909
+Ballina,Dr. Andrew,Aesthetic Medical Specialist,Beyond Beauty Skin Clinic,+353 86 893 4441
+Ballina,Dr. Kay Moran,General Practitioner,Moyview Family Practice,+353 96 22044
+Ballina,Dr. Lisa,Medical Aesthetic Doctor,Ballina Medical Centre,+353 96 80600
+Westport,Dr. Oliver Whyte,GP (Skin Care & Minor Surgery),Westport Medical Clinic,+353 98 27500
+Westport,Dr. Ailíse Loftus,General Practitioner (Skin Health),Westport Medical Clinic,+353 98 27500
+Westport,Dr. Lucy Hurley,General Practitioner,Westport Medical Clinic,+353 98 27500
+Westport,Dr. Ita Mullaghy,General Practitioner,Westport Medical Centre,+353 98 25032
+Westport,Dr. Deirdre Collins,General Practitioner,Dr. Deirdre Collins Surgery,+353 98 28933
+Roscommon Town,Advanced Nurse Practitioner,Skin Cancer (See-and-Treat),Roscommon University Hospital,+353 90 662 6200
+Roscommon Town,Lucy Carty (Nurse Led),Medical-Grade Skin & Laser,Eden Skin & Laser Clinic,+353 90 662 5904
+Roscommon Town,Dr. John Keenan,GP Specialist (Minor Surgery),Roscommon Medical Centre,+353 90 662 6289
+Roscommon Town,The Skin Clinic Team,Skin Rejuvenation & Laser,The Skin Clinic,+353 90 666 4021
+Roscommon Town,Dr. Tomas Donegan,General Practitioner (Skin),Roscommon Medical Centre,+353 90 662 6289
+Boyle,Dr. Joe Hussey,GP Specialist (Dip. Dermatology),Abbey Medical Centre,+353 71 966 2230
+Boyle,Dr. Barry Cosgrove,General Practitioner,Boyle Clinic,+353 71 966 3386
+Boyle,Dr. Margaret Loftus,Family Medicine & Skin Health,Loftus Medical Centre,+353 71 966 2230
+Boyle,Dr. Darragh Loftus,General Practitioner,Loftus Medical Centre,+353 71 966 2230
+Boyle,Dr. Rachel Duignan,General Practitioner,Abbey Medical Centre,+353 71 966 2230
+Castlerea,Dr. Madeleine Ni Dhalaigh,GP (Dermatology & Cryotherapy),Kelly Henry Medical Centre,+353 94 962 0168
+Castlerea,Dr. Michael Henry,General Practitioner (Skin),Kelly Henry Medical Centre,+353 94 962 0168
+Castlerea,Dr. Caitriona Fahey,General Practitioner,Kelly Henry Medical Centre,+353 94 962 0168
+Castlerea,Dr. Lisa Lavelle,General Practitioner,Kelly Henry Medical Centre,+353 94 962 0168
+Castlerea,Dr. Marc McCafferty,General Practitioner,The Medical Centre,+353 94 962 0015
+Sligo Town,Dr. Dermot McKenna,Consultant Dermatologist,Sligo University Hospital,+353 71 917 1111
+Sligo Town,Dr. Suzanne Clements,Consultant Dermatologist,Kingsbridge Private Hospital,+353 71 916 2649
+Sligo Town,Dr. Joanna Perlinska,GP Specialist (Dermatology),Shore Family Practice,+353 71 915 0002
+Sligo Town,Dr. Seán O'Flynn,GP (General Medicine & Skin),Shore Family Practice,+353 71 915 0002
+Sligo Town,Therapist Team,Medical Aesthetic Clinic,Thérapie Clinic Sligo,+353 71 901 1107
+Strandhill,Dr. Siobhan Tobin,GP (Minor Skin Procedures),Strandhill Surgery,+353 71 916 8110
+Strandhill,Dr. Matt O'Mahony,General Practitioner,Strandhill Surgery,+353 71 916 8110
+Strandhill,Dr. Aisling Ryan,Consultant Dermatologist,Strandhill (Vhi Partner),+353 1 912 5950
+Strandhill,Nurse Caroline Henry,GP Practice Nurse (Skin Care),Strandhill Surgery,+353 71 916 8110
+Strandhill,Skin Clinic Team,Dermatology & Cryotherapy,Drumcliffe Family Practice,+353 71 916 3543
+Ballymote,Dr. J.P. Moran,General Practitioner,Ballymote Health Centre,+353 71 918 3333
+Ballymote,Dr. Fiona McElligott,General Practitioner,Ballymote Health Centre,+353 71 918 3333
+Ballymote,Dr. Michael Coleman,General Practitioner,Ballymote Health Centre,+353 71 918 3333
+Ballymote,Dr. Geraldine McCann,General Practitioner,Ballymote Health Centre,+353 71 918 3333
+Ballymote,Dr. Seamus Sreenan,General Practitioner,Ballymote Health Centre,+353 71 918 3333
+Carlow Town,Dr. Sonia Culda,GP (Skin Health),Carlow Medical (Centric Health),+353 59 913 3292
+Carlow Town,Dr. Helen Delaney,General Practitioner,Tullow Street Surgery,+353 59 913 0770
+Carlow Town,Dr. Andres Pinzon,General Practitioner,Vitacare,+353 59 917 6840
+Tullow,Dr. Eithne Bolger,General Practitioner,Mill Street Medical Centre,+353 59 915 2222
+Bagenalstown,Dr. Mary Ellen Bohane,General Practitioner,MB Medical,+353 59 972 1650
+Dublin City,Prof. Nicola Ralph,Consultant Dermatologist,Institute of Dermatologists,+353 1 912 3030
+Dublin City,Dr. Geraldine Morrow,Consultant Dermatologist,Dr. Morrow Dermatology,+353 1 497 0392
+Tallaght,Prof. Anne-Marie Tobin,Consultant Dermatologist,Tallaght University Hospital,+353 1 414 2353
+Swords,Dr. Asad Salim,Consultant Dermatologist,Hermitage Medical Clinic,+353 1 645 9793
+Dún Laoghaire,Prof. Aoife Lally,Consultant Dermatologist,St. Michael's Hospital,+353 1 221 4189
+Naas,Dr. Nicholas Walsh,Consultant Dermatologist,Naas General Hospital,+353 45 849 875
+Naas,Dr. Bebhinn,Aesthetic Medicine,Renew Skin Clinic,+353 45 901 111
+Newbridge,Dr. Lena Healy,GP Specialist (Dermatology),Centric Health Newbridge,+353 45 433 000
+Celbridge,Dr. Brendan O'Shea,General Practitioner,Celbridge Medical Centre,+353 1 627 2327
+Leixlip,Dr. Catherine Harkin,General Practitioner,Leixlip Medical Centre,+353 1 624 4476
+Kilkenny City,Dr. Blaithin Moriarty,Consultant Dermatologist,St. Luke's General Hospital,+353 56 778 5000
+Kilkenny City,Dr. Colin Buckley,Consultant Dermatologist,Autism Hospital (UPMC),+353 56 777 5275
+Kilkenny City,Dr. Julie McMahon,GP (Dip. Dermatology),Ayrefield Medical Centre,+353 56 772 1320
+Thomastown,Dr. Eilis Maher,General Practitioner,Oldchapel Medical Centre,+353 56 775 6133
+Callan,Dr. Emma O'Keeffe,GP (Dip. Dermatology),Callan Medical Centre,+353 56 772 5237
+Portlaoise,Dr. Sharon Delaney,Aesthetic Medical Doctor,Dr. Sharon Delaney Aesthetics,+353 89 417 0615
+Portlaoise,Malwina Glowacka,Advanced Skin Specialist,Mela Derm Clinic,+353 87 186 9801
+Portlaoise,Dr. Averil Atkinson,General Practitioner,Maryborough Family Practice,+353 57 866 2929
+Mountmellick,Dr. Sinead Lynch,General Practitioner,An Lialann Clinic,+353 57 862 4299
+Abbeyleix,Dr. John Madden,General Practitioner,Abbeyleix Health Centre,+353 57 873 1772
+Longford Town,Dr. Mel Gorman,GP (Skin Screening Specialist),Mole Check Clinic,+353 43 334 5182
+Longford Town,Dr. Roumi,Medically Led Skin Specialist,Alpha Medical Clinic,+353 85 811 9464
+Longford Town,Dr. Kevin Flannagan,General Practitioner,College Medical Centre,+353 43 334 8884
+Edgeworthstown,Practice Team,General Medical Services,Edgeworthstown Medical,+353 43 667 1157
+Ballymahon,Practice Team,Dermatology & Cryotherapy,Ballymahon Medical Centre,+353 90 643 2110
+Dundalk,Dr. Hilary Aesthetics,Dermatology Specialist,Dr. Hilary Aesthetics,+353 42 933 0000
+Dundalk,Practice Team,Primary Dermatology,The Square Medical (Centric),+353 42 933 1333
+Drogheda,Dr. Sinead Collins,Consultant Dermatologist,Our Lady of Lourdes Hospital,+353 41 987 4796
+Drogheda,Sharon Team,Advanced Skin Consultant,Mi Skin Clinic,+353 41 980 3666
+Ardee,Sonya (Nurse Led),Skin & Scar Specialist,The Skin & Scar Nurse,+353 85 725 5330
+Navan,Dr. Niall Conlon,Consultant Immunologist (Skin),Our Lady's Hospital Navan,+353 46 907 8500
+Navan,Dr. Seamus McMenamin,General Practitioner,Bedford Medical Centre,+353 46 902 1194
+Trim,Dr. Joseph Gilsenan,General Practitioner,Trim Medical Centre,+353 46 943 1244
+Kells,Dr. James Deery,General Practitioner,Kells Medical Centre,+353 46 924 0013
+Ashbourne,Dr. Sinead Beirne,General Practitioner,Ashbourne Family Practice,+353 1 835 4004
+Tullamore,Dr. David Whitford,General Practitioner (Skin),Tullamore Medical Centre,+353 57 932 1445
+Tullamore,Dr. Brendan Kennedy,General Practitioner,The Medical Centre,+353 57 932 1445
+Tullamore,Nurse Specialist,Medical Grade Skin & Laser,Pauline's Skin and Laser,+353 57 932 2842
+Birr,Dr. Aisling McMahon,GP (Dip. Dermatology),Kilcormac Medical Centre,+353 57 913 5029
+Edenderry,Dr. Edward J. O'Reilly,General Practitioner,Edenderry Medical Centre,+353 46 973 1358
+Mullingar,Dr. Anna Gunning,Aesthetic Skin Doctor,The Laser and Skin Clinic,+353 44 934 7800
+Mullingar,Dr. Jerry O'Flynn,General Practitioner,Mary Street Medical Centre,+353 44 934 0614
+Mullingar,Dr. Richard Look Tong,General Practitioner,Midland Regional Hospital,+353 44 934 0221
+Athlone,Dr. Alanna Keena,GP (Special Interest Dermatology),SkinCheck Athlone,+353 90 649 8839
+Athlone,Dr. Zoe Flood,GP (Dermoscopy Specialist),SkinCheck Athlone,+353 90 649 8839
+Wexford Town,Dr. John Flanagan,GP (Special Interest Dermatology),SkinGP Wexford,+353 53 914 0000
+Wexford Town,Belinda Kehoe,Advanced Skin Consultant,Wexford Skin Clinic,+353 87 250 8772
+Wexford Town,Dr. Daniel Kelly,GP (Skin Trainee),SkinGP Wexford,+353 53 914 0000
+Enniscorthy,Dr. William Lynch,General Practitioner,The Medical Centre,+353 53 923 3460
+Gorey,Practice Team,Medical Aesthetic Skin,Tatiane Beauticians Gorey,+353 85 734 6415
+Wicklow Town,Dr. Carly Flynn,General Practitioner,Carlton Clinic,+353 40 467 422
+Bray,Dr. Danielle Divilly,GP (Cosmetic Dermatology),Div Med Skin Clinic,+353 1 286 0568
+Bray,Dr. Dara Owens,General Practitioner,Carlton Clinic,+353 40 467 422
+Greystones,Dr. Jenny Linders,GP (Skin Cancer Medicine),Greystones Medical Centre,+353 1 287 4275
+Arklow,Dr. Eoin Spillane,General Practitioner,Arklow Medical Centre,+353 40 232 424
+Ennis,Dr. Gillian Murphy,Consultant Dermatologist,University Hospital Limerick (Regional),+353 61 301 111
+Ennis,Dr. Nadine,Aesthetic Medical Doctor,Dr. Nadine Aesthetics,+353 87 685 4257
+Shannon,Dr. Yvonne Williams,General Practitioner,Shannon Medical Centre,+353 61 705 000
+Kilrush,Dr. Paraic Meaney,GP (Skin Special Interest),Burren Medical Centre,+353 65 683 7604
+Killaloe,Dr. Michael Carmody,General Practitioner,East Clinic,+353 61 376 349
+Cork City,Dr. John Bourke,Consultant Dermatologist,South Infirmary Victoria University Hospital,+353 21 492 6100
+Cork City,Prof. Michelle Murphy,Consultant Dermatologist,South Infirmary Victoria University Hospital,+353 21 492 6100
+Ballincollig,Practice Team,Primary Care Dermatology,Ovens-Ballincollig Medical Centre,+353 21 487 1141
+Kinsale,Dr. Tony Foley,GP (Special Interest Dermatology),Kinsale Medical Centre,+353 21 477 2253
+Mallow,Dr. Ranga,GP (Skin Cancer Screening),Carrigtwohill Dermatology Clinic (Regional),+353 21 485 3831
+Tralee,Dr. Noirin Ni Scannlain,Consultant Dermatologist,Bon Secours Hospital Tralee,+353 66 714 9800
+Tralee,Dr. David Buckley,GP Specialist (Dermatology),Kerry Skin Clinic,+353 66 712 5611
+Killarney,Dr. Mary Bennett,Consultant Dermatologist,South Infirmary (Visits Regionally),+353 21 492 6100
+Listowel,Practice Team,General Practitioner,Listowel Medical Centre,+353 68 21455
+Dingle,Practice Team,Primary Dermatology,Dingle Medical Centre,+353 66 915 2225
+Limerick City,Dr. Bart Ramsay,Consultant Dermatologist,Barrington’s Hospital (Bon Secours),+353 61 411 755
+Limerick City,Dr. Kashif Ahmad,Consultant Dermatologist,University Hospital Limerick,+353 61 301 111
+Limerick City,Dr. Marina O’Kane,Consultant Dermatologist,Limerick Skin Clinic,+353 61 513 189
+Newcastle West,Dr. Siobhan Gallagher,GP (Dip. Dermatology),Newcastle West Medical Hall,+353 69 61144
+Abbeyfeale,Dr. James J. Moloney,General Practitioner,Abbeyfeale Medical Centre,+353 68 31102
+Clonmel,Dr. David Buckley,GP Specialist (Dermatology),Clonmel Skin Clinic,+353 66 712 5611
+Nenagh,Dr. Pat Harrold,General Practitioner,Nenagh Medical Centre,+353 67 31215
+Thurles,Dr. Liam Collins,General Practitioner,Collins Medical Centre,+353 50 421 155
+Cashel,Dr. Michael Ryan,General Practitioner,Cashel Medical Centre,+353 62 61533
+Nenagh,Practice Team,Medical Aesthetic Skin,Medi-Cosmetic Nenagh,+353 67 34500
+Waterford City,Dr. Gillian Murphy,Consultant Dermatologist,University Hospital Waterford,+353 51 848 000
+Waterford City,Dr. Orla Walsh,Consultant Dermatologist,Whitfield Clinic (UPMC),+353 51 319 830
+Waterford City,Dr. Neasa Houlihan,Consultant Dermatologist,University Hospital Waterford,+353 51 848 000
+Dungarvan,Dr. Tom Higgins,General Practitioner,High Street Medical Centre,+353 58 41183
+Tramore,Dr. Austin Byrne,General Practitioner,Tramore Medical Clinic,+353 51 381 122
+Belfast,Dr. Julian Handley,Consultant Dermatologist,Kingsbridge Private Hospital,+44 28 9066 7878
+Antrim Town,Dr. Donal O'Kane,Consultant Dermatologist,Antrim Area Hospital,+44 28 9442 4000
+Ballymena,Dr. Kerry Gormley,Consultant Dermatologist,Ballymena Health Centre,+44 28 2563 5200
+Lisburn,Dr. Olga Fitzgerald,Consultant Dermatologist,Laganside Medical Practice,+44 28 9260 3111
+Belfast,Dr. Olivia McNeill,Consultant Dermatologist,Dermatology NI,+44 28 9068 7323
+Armagh City,Dr. Michael Curran,General Practitioner (Skin),Abbey Court Surgery,+44 28 3752 1500
+Newry,Dr. S. Hoey,Consultant Dermatologist,Daisy Hill Hospital,+44 28 3026 6022
+Lurgan,Dr. J. Beattie,Consultant Dermatologist,Lurgan Hospital,+44 28 3834 1100
+Portadown,Dr. L. Newell,Consultant Dermatologist,Craigavon Area Hospital,+44 28 3833 4444
+Newry,Dr. Paul McMenamin,Aesthetic Skin Doctor,The Newry Clinic,+44 28 3025 7717
+Cavan Town,Dr. Caitriona Fahey,General Practitioner (Skin),Cavan Medical Centre,+353 49 433 1334
+Cavan Town,Dr. Dara Hume,General Practitioner,Cavan Medical Practice,+353 49 433 1395
+Bailieborough,Dr. Eamon O'Shea,General Practitioner,Bailieborough Health Centre,+353 42 966 5055
+Virginia,Dr. Paul McInerney,General Practitioner,Virginia Medical Centre,+353 49 854 8414
+Cavan Town,Dermatology Team,Consultant Led Clinics,Cavan General Hospital,+353 49 437 6000
+Letterkenny,Dr. Lesley-Ann Murphy,Consultant Dermatologist,Letterkenny University Hospital,+353 74 912 5888
+Donegal Town,Dr. Dara McEniff,GP (Skin Special Interest),Millrow Family Practice,+353 74 972 1545
+Buncrana,Dr. Cyril Sullivan,General Practitioner,Buncrana Medical Centre,+353 74 936 1041
+Lifford,Dr. Martin Coyne,General Practitioner,Lifford Health Centre,+353 74 914 1024
+Letterkenny,Dr. Sinead McLaughlin,General Practitioner,Scally Place Medical,+353 74 916 4111
+Downpatrick,Dr. S. Hoey,Consultant Dermatologist,Downe Hospital,+44 28 4461 3311
+Newry,Dr. Paul McMenamin,Aesthetic Skin Doctor,The Newry Clinic,+44 28 3025 7717
+Bangor,Dr. Julian Handley,Consultant Dermatologist,Kingsbridge Private Hospital,+44 28 9066 7878
+Newtownards,Dr. Donal O'Kane,Consultant Dermatologist,Ards Community Hospital,+44 28 9181 2661
+Bangor,Dr. Olivia McNeill,Consultant Dermatologist,Dermatology NI,+44 28 9068 7323
+Enniskillen,Dr. Joanna Perlinska,GP Specialist (Dermatology),South West Acute Hospital,+44 28 6638 2000
+Enniskillen,Dr. J.L. Murphy,Consultant Dermatologist,Erne Health Centre,+44 28 6638 2000
+Enniskillen,Dr. Siobhan Gallagher,GP (Dip. Dermatology),Lakeside Medical Practice,+44 28 6632 2707
+Lisnaskea,Dr. J. Meade,General Practitioner,Maple Healthcare,+44 28 6772 1566
+Enniskillen,Practice Team,Medical Aesthetic Skin,The Skin Clinic Fermanagh,+44 28 6632 0200
+Derry City,Dr. David Alderdice,Consultant Dermatologist,Altnagelvin Area Hospital,+44 28 7134 5171
+Derry City,Dr. Michael Henry,Aesthetic Medical Doctor,North West Independent Hospital,+44 28 7035 8400
+Coleraine,Dr. Kerry Gormley,Consultant Dermatologist,Causeway Hospital,+44 28 7032 7032
+Limavady,Dr. Richard Look Tong,GP Specialist (Dermatology),Limavady Health Centre,+44 28 7776 1100
+Derry City,Dr. Paul McInerney,Consultant Dermatologist,Derry Skin Clinic,+44 28 7134 5171
+Monaghan Town,Dr. Caitriona Fahey,General Practitioner (Skin),The Medical Centre,+353 47 81031
+Monaghan Town,Dermatology Team,Consultant Led Clinics,Monaghan Hospital,+353 47 38800
+Carrickmacross,Dr. Dara Hume,General Practitioner,Carrickmacross Medical Centre,+353 42 966 1383
+Castleblayney,Dr. Eamon O'Shea,General Practitioner,Castleblayney Health Centre,+353 42 974 0011
+Monaghan Town,Dr. Roumi,Medically Led Skin,Alpha Medical Clinic,+353 85 811 9464
+Omagh,Dr. Martin Coyne,Consultant Dermatologist,Omagh Hospital & Primary Care,+44 28 8283 3100
+Strabane,Dr. Sinead McLaughlin,General Practitioner,Strabane Health Centre,+44 28 7138 4100
+Dungannon,Dr. J. Beattie,Consultant Dermatologist,South Tyrone Hospital,+44 28 8772 2821
+Omagh,Dr. Lisa Lavelle,Aesthetic Skin Doctor,The Omagh Clinic,+44 28 8225 9119
+Strabane,Practice Team,GP Dermatology Services,Riverside Medical Practice,+44 28 7138 4118
